@@ -1,5 +1,5 @@
-- 930 Colors
-Pattern:true, true, true, true
+930 Colors
+- Pattern:true, true, true, true
 
 Blue Alliance
 - Pattern:true, true, false, false
